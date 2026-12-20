@@ -1,0 +1,5 @@
+names = ("Rahul", "Divya", "Arjun", "Rahul", "Meena") 
+print("Tuple of names   :", names) 
+print("Total names      :", len(names)) 
+print("Count of 'Rahul' :", names.count("Rahul")) 
+print("Index of 'Arjun' :", names.index("Arjun"))

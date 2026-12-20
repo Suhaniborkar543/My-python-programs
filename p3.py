@@ -1,0 +1,18 @@
+num1 = int(input("Enter an integer: "))
+num2 = float(input("Enter a floating-point number: "))
+text = input("Enter a string: ")
+bool_value = input("Enter a Boolean value (True/False): ")
+# Display values and data types
+print("\n--- Values and Data Types ---")
+print("Integer :", num1, type(num1))
+print("Float :", num2, type(num2))
+print("String :", text, type(text))
+print("Boolean :", bool_value, type(bool_value))
+# Arithmetic operations
+print("\n--- Arithmetic Operations ---")
+print("Addition :", num1 + num2)
+print("Multiplication:", num1 * num2)
+print("\n--- String Operations ---")
+print("Uppercase :", text.upper())
+print("Lowercase :", text.lower())
+print("Length :", len(text))
